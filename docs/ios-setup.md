@@ -93,7 +93,7 @@ Open `https://www.instagram.com/` in Safari. You should:
 - get redirected to `?variant=following`
 - see a chronological feed of only the accounts you follow
 - see **no Reels tab** in the bottom navigation
-- see a faint `IF` badge in the bottom-left corner
+- see a faint `IF` badge in the top-left corner
 
 No badge means the script isn't running. Go back to step 5 — iOS resets extension
 permissions more often than you'd expect.
