@@ -4,7 +4,7 @@ Instagram ships DOM changes regularly. Expect to spend ten minutes on this every
 
 ## Is it even running?
 
-Look for the faint `IF` badge in the bottom-left corner.
+Look for the faint `IF` badge in the top-left corner.
 
 | Symptom | Cause |
 |---|---|
